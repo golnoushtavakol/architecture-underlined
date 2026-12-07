@@ -188,8 +188,16 @@ def publish(root, now, load_stories=collect):
     archive = root / "archive"
     today = now.date().isoformat()
     snapshot = archive / today / "index.html"
+    editorial_path = root / "editorial" / "current.json"
+    curated_issue = json.loads(editorial_path.read_text(encoding="utf-8")) if editorial_path.exists() else None
+    use_curated_issue = curated_issue is not None and curated_issue["date"] == today
     archived_edition = EDITION.search(snapshot.read_text(encoding="utf-8")) if snapshot.exists() else None
-    if archived_edition:
+    if use_curated_issue:
+        edition = dict(previous, date=today, news_date=today, kind="editorial",
+                       stories=curated_issue["stories"], cutoff=now.isoformat())
+        if previous["date"] == today and previous.get("editorial") == curated_issue["sections"]:
+            edition["cutoff"] = previous["cutoff"]
+    elif archived_edition:
         edition = json.loads(archived_edition[2])
         print(f"Edition already archived for {today}. Preserving its content.")
     elif snapshot.exists() and previous["date"] == today:
@@ -211,12 +219,20 @@ def publish(root, now, load_stories=collect):
     }
     if not snapshot.exists():
         issue_dates.add(today)
+    if curated_issue and curated_issue["date"] <= today:
+        edition["editorial"] = curated_issue["sections"]
     edition["issues"] = sorted(issue_dates, reverse=True)
     curated = load_event_listings(root / "events/listings.json", edition["date"])
     discovered = load_event_listings(archive / "event-discovery.json", edition["date"])
-    edition["event_listings"] = curated + discovered
+    listings = {}
+    end_of_window = (now.date() + timedelta(days=31)).isoformat()
+    for event in curated + discovered:
+        if event["start_date"] <= end_of_window:
+            key = (event["start_date"], re.sub(r"\W+", "", event["title"].casefold()))
+            listings.setdefault(key, event)
+    edition["event_listings"] = list(listings.values())
     output = render(page, edition)
-    if not snapshot.exists():
+    if not snapshot.exists() or use_curated_issue:
         snapshot.parent.mkdir(parents=True, exist_ok=True)
         snapshot.write_text(output, encoding="utf-8")
     page_path.write_text(output, encoding="utf-8")
