@@ -225,7 +225,7 @@ def publish(root, now, load_stories=collect):
     curated = load_event_listings(root / "events/listings.json", edition["date"])
     discovered = load_event_listings(archive / "event-discovery.json", edition["date"])
     listings = {}
-    end_of_window = (now.date() + timedelta(days=31)).isoformat()
+    end_of_window = (now.date() + timedelta(days=45)).isoformat()
     for event in curated + discovered:
         if event["start_date"] <= end_of_window:
             key = (event["start_date"], re.sub(r"\W+", "", event["title"].casefold()))

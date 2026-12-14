@@ -283,18 +283,88 @@
       ],
       "competitions": [
         [
-          "REGISTER BY DEC 10",
-          "New York High Falls Riverfront Market",
-          "Buildner’s open call asks for a market and public space overlooking Rochester’s Genesee River gorge. Submissions are due January 18.",
-          "https://architecturecompetitions.com/newyorkmarket/",
-          "2026-12-10"
+          "SUBMIT BY JAN 15",
+          "Aurelia Prize in Design for Space Urbanism",
+          "A free ideas competition for lunar settlements and the infrastructure that could sustain them. Open to individuals and teams ages 18 and up, with a $100,000 grand prize.",
+          "https://www.aureliainstitute.org/prize",
+          "2027-01-15"
+        ],
+        [
+          "SUBMIT BY JAN 26",
+          "Architectural League Prize 2027: DEMO",
+          "Portfolio competition for designers within ten years of their degree. This year’s theme considers building and unbuilding. Winners receive $2,000 each and present work in June.",
+          "https://archleague.org/competition/lp27/",
+          "2027-01-26"
+        ],
+        [
+          "SUBMIT BY FEB 5",
+          "Sky to Moon",
+          "Design two stations for a mountain fly line in Sasso di Castalda, Italy. The municipality funds €10,000 in cash prizes, including €7,000 for first place.",
+          "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
+          "2027-02-05"
+        ],
+        [
+          "APPLY BY FEB 7",
+          "Harvard GSD Wheelwright Prize",
+          "A $100,000 fellowship for an independent architectural research project involving international travel. Open to individual architects within 15 years of an accredited professional degree. Licensure is optional.",
+          "https://www.gsd.harvard.edu/architecture/fellowships-prizes-and-travel-programs/wheelwright-prize/",
+          "2027-02-07"
+        ],
+        [
+          "REGISTER BY FEB 14",
+          "Amazon River Dwellers",
+          "Design flood-resilient housing for Amazonian river communities. Teams need at least one member aged 18–35. First place receives €8,000 and proposals are due February 17.",
+          "https://www.youngarchitectscompetitions.com/open-competitions/amazon-river-dwellers",
+          "2027-02-14"
         ],
         [
           "REGISTER BY FEB 23",
           "2027 eVolo Skyscraper Competition",
-          "Open ideas competition on the future of tall buildings. The early fee expires December 8 and proposals are due March 9.",
+          "Open ideas competition on the future of tall buildings. The entry fee is $175, first place receives $5,000, and proposals are due March 9.",
           "https://www.evolo.us/registration-2027-skyscraper-competition/",
           "2027-02-23"
+        ],
+        [
+          "SUBMIT BY MAR 26",
+          "Brugnera Futura",
+          "Rework a former industrial site as a new neighborhood in northeastern Italy. The municipality funds €28,000 in cash across the two-stage competition, including €14,000 for the winner.",
+          "https://www.terravivacompetitions.com/brugnera-futura-competition-2026/",
+          "2027-03-26"
+        ],
+        [
+          "REGISTER BY APR 15",
+          "Bellano Cotton Mill Museum",
+          "Adapt part of a former Lake Como cotton mill into a museum and cultural venue. Proposals are due May 24. Winners earn entry to the separate €50,000 Buildner Medal competition. Bellano itself carries no cash prize.",
+          "https://architecturecompetitions.com/cottonmill",
+          "2027-04-15"
+        ],
+        [
+          "SUBMIT BY APR 30",
+          "Funes House",
+          "Design a home near Rosario, Argentina, that can expand over time. The brief focuses on how daily life shifts between interior and outdoor spaces.",
+          "https://www.terravivacompetitions.com/funes-house-competition-2026/",
+          "2027-04-30"
+        ],
+        [
+          "SUBMIT BY MAY 7",
+          "Courtyard Stories",
+          "Transform an existing courtyard complex in Calcinate, Italy, into a single-family home. The brief asks entrants to work with the inherited buildings and their outdoor rooms.",
+          "https://www.terravivacompetitions.com/courtyard-stories-competition-2026/",
+          "2027-05-07"
+        ],
+        [
+          "TEAM APPLICATION BY MAY 12",
+          "Hanasaari International Idea and Implementation Competition",
+          "The City of Helsinki seeks consortia to reimagine the Hanasaari power plant and its waterfront. A January 15 seminar introduces the brief and the multistage selection process.",
+          "https://www.hel.fi/en/urban-environment-and-traffic/plots-and-building-permits/applying-for-a-plot/plot-draws-and-competitions/hanasaaren-idea-ja-toteutuskilpailu",
+          "2027-05-12"
+        ],
+        [
+          "SUBMIT BY MAY 20",
+          "Dzepane Fortress",
+          "Reimagine a fortress in Bitola, North Macedonia, as a place for community use. First place receives €3,000 in this adaptive-reuse competition.",
+          "https://www.terravivacompetitions.com/dzepane-fortress-competition-2026/",
+          "2027-05-20"
         ],
         [
           "REGISTER BY JUN 2",
@@ -527,6 +597,7 @@
         "World Architecture Festival",
         "https://www.worldarchitecturefestival.com/"
       ]
-    ]
+    ],
+    "competitions_updated": "2026-12-13"
   }
 }
